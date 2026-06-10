@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Literature Organizer"
+  short_description: "整理 Zotero 文献库：只读审计、去重、PDF 附件检查、分类计划和复查。"
+  default_prompt: "整理这个 Zotero 文献库：先只读审计并生成计划；如需写入，先备份，再执行去重、附件整理或分类，最后复查。"

@@ -1,12 +1,23 @@
-# Codex Skills
+# Zotero Literature Organizer Skill
 
-This repository stores personal Codex skills and workflow notes.
+This repository publishes a general-purpose Codex skill for organizing Zotero literature libraries.
 
-## Included Skills
+## Skill
 
-- `skills/bof-zotero-literature-organizer`: BOF/converter steel-slag Zotero literature library organization, including read-only audits, duplicate/top-level PDF checks, BOF-first classification rules, and safe Zotero write workflow guidance.
+- `skills/zotero-literature-organizer`
+
+## What It Helps With
+
+- Zotero local health checks
+- read-only library audits
+- duplicate reference detection
+- top-level/orphan PDF attachment review
+- collection classification planning
+- safe cleanup workflow design
+- post-change verification
 
 ## Safety Notes
 
-- The included audit script opens the Zotero SQLite database in read-only mode by default.
+- The audit script opens `zotero.sqlite` in read-only mode.
+- The skill instructs Codex to make a plan and backup before any write operation.
 - Do not commit local Zotero databases, PDFs, credentials, backups, or Codex runtime state.
