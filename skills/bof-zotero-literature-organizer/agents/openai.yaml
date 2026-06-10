@@ -1,0 +1,4 @@
+interface:
+  display_name: "BOF Zotero Literature Organizer"
+  short_description: "整理转炉钢渣 Zotero 文献库：PDF 核验、去重、分类和复查。"
+  default_prompt: "整理这个 BOF/转炉钢渣 Zotero 文献库：先只读审计，生成计划；如需写入，先备份，再执行分类或清理，最后复查。"
